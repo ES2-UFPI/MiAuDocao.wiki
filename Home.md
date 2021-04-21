@@ -1,4 +1,4 @@
-Wiki do projeto MiAuDoção, uma aplicação voltada para a adoção de animais.
+Bem-vindo(a) à Wiki do projeto **MiAuDoção**: uma aplicação voltada para a adoção de animais.
 
-
-[Especificação de Requisitos de Software (ERSw)](https://1drv.ms/w/s!AutG7wzZvFraicMOFCV3gq5lFnYjQw?e=7a0giD)
+# Documentos e informações do projeto
+[Especificação de Requisitos de Software (ERSw)](https://1drv.ms/w/s!AutG7wzZvFraicMOrfDwiIF7Lmdbkg?e=CtDngh)
