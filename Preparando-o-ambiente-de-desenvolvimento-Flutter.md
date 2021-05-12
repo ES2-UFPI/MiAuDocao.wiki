@@ -1,4 +1,4 @@
-# Índice
+# Sumário
 - [Linux](#linux)
   * [1. Instalando o Java](#1-instalando-o-java)
   * [2. Instalando o Git](#2-instalando-o-git)
