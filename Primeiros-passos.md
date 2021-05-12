@@ -7,7 +7,13 @@
 * Abra o terminal na pasta escolhida;
 * Execute o comando `flutter create nome_do_projeto` (onde `nome_do_projeto` é o nome de sua escolha para o projeto) e aguarde a criação;
 * Para entrar no diretório do projeto, execute `cd nome_do_projeto`;
-* Inicie um emulador no AVD Manager do Android Studio. Para instalar e executar a aplicação, execute o comando `flutter run`. Caso não tenha nenhum emulador em execução, a aplicação será executada no Chrome ou outro navegador compatível.
+* Inicie um emulador no AVD Manager do Android Studio. Para instalar e executar a aplicação, execute o comando `flutter run`. Caso não tenha nenhum emulador em execução, a aplicação será executada no Chrome ou outro navegador compatível;
+* Observe os arquivos e pastas criados. Na pasta `lib` é onde devemos incluir o código-fonte da nossa aplicação. Observe também que temos um arquivo `main.dart` contendo o código da aplicação inicial;
+* Ao concluir a instalação, teremos a seguinte aplicação:
+
+<p align="center"> 
+<img src="https://user-images.githubusercontent.com/24456956/117973166-6c1bcd80-b302-11eb-9d77-07eb8722eb47.png">
+</p>
 
 # Executando a partir do VS Code
 * Abra a pasta do projeto no VS Code;
