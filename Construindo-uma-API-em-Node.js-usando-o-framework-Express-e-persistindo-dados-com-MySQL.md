@@ -181,6 +181,7 @@ Em seguida, podemos montar uma *query* para salvar um novo animal no nosso banco
 ```js
 exports.post = (req, res, next) => {
   const nome = req.params.nome;
+
   pool.getConnection((err, connection) => {
     connection.query(`INSERT INTO animal (id, nome) VALUES (?, ?)`, [
       Math.floor(10000 + Math.random() * 90000),
@@ -275,6 +276,7 @@ Recebendo o ID pela URL, podemos definir o nosso método `DELETE` no `animalCont
 ```js
 exports.delete = (req, res, next) => {
   const id = req.params.id;
+
   pool.getConnection((err, connection) => {
     connection.query(`DELETE FROM animal WHERE id = ?`, [
       id
@@ -307,4 +309,6 @@ E podemos ver que foi excluído com sucesso.
 # Considerações finais
 Alguns outros detalhes podem implementados em uma API, como por exemplo, autenticação, validação de dados antes de persisti-los, entre outras configurações. Nesta página foi abordado um exemplo básico, mas abrangendo os principais pontos sobre a construção de uma API usando o framework Express com persistência de dados em um banco de dados MySQL.
 
-O projeto completo está neste [repositório no GitHub]()
+O projeto completo está neste [repositório no GitHub](https://github.com/diegowinter/exemplo-express).
+
+Algumas partes deste tutorial foram baseadas [neste artigo](https://medium.com/xp-inc/criando-uma-api-node-em-10-passos-com-express-js-52b2d612a8a9).
