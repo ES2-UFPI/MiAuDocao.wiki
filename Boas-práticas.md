@@ -112,7 +112,7 @@ int _item;
 ```
 
 ## Use arrow functions em alguns casos
-Para funções que contém somente uma expressão, use arrow funcitons.
+Para funções que contém somente uma expressão, use arrow functions.
 ```dart
 // Evite
 get idade {
@@ -137,3 +137,46 @@ Ao trabalhar com listas infinitas ou muito longas, devemos utilizar o `ListView.
 Um Widget que não muda ao chamar `setState()` deve ser definido como constante para prevenir que seja reconstruído. Isso contribui com a performance.
 
 Esta parte do tutorial foi baseada [neste artigo](https://medium.com/flutter-community/flutter-best-practices-and-tips-7c2782c9ebb5).
+
+# JavaScript
+
+## Declarações no topo
+Declare as variáveis no início ara melhor clareza e para ter um lugar para se procurar as variáveis locais. Isso também evita que façamos novas declarações.
+```js
+let nome, raca, cidade, idade;
+
+nome = 'Caramelo';
+raca = 'Vira-lata';
+cidade = 'Teresina';
+idade = 2;
+```
+
+## Inicialize variáveis
+Ao inicializar variáveis pode resultar em um código limpo e evita valores indefinidos.
+```js
+let nome = '',
+raca = '',
+cidade = '',
+idade = 0;
+```
+
+## Não declare objetos Number, String ou Boolean
+Sempre trate numbers, strings ou booleans como valores primitivos. Não como objetos. Declarar estes tipos como objetos reduz a velocidade de execução e pode ter alguns efeitos:
+```js
+let x = 'Caramelo';
+let y = new String('Caramelo');
+(x === y) // é falso porque x é uma string e y é um objeto.
+```
+ou também:
+```js
+let x = new String('Caramelo');
+let y = new String('Caramelo');
+(x == y) // é falso porque não podemos comparar objetos.
+```
+
+## Não use `new Object()`
+* Use `{}` em vez de `new Object()`
+* Use `` em vez de ``
+* Use `` em vez de ``
+* Use `` em vez de ``
+* Use `` em vez de ``
