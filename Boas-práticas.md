@@ -1,6 +1,6 @@
 Nesta página estão reunidas boas práticas de desenvolvimento que devem ser seguidas no projeto.
 
-# Flutter
+# Dart e Flutter
 
 ## Convenções de nomenclatura
 **Classes**, **enums**, **typedefs** e **extensions** devem ter seus nomes definidos em `UpperCamelCase`.
@@ -141,7 +141,7 @@ Esta parte do tutorial foi baseada [neste artigo](https://medium.com/flutter-com
 # JavaScript
 
 ## Declarações no topo
-Declare as variáveis no início ara melhor clareza e para ter um lugar para se procurar as variáveis locais. Isso também evita que façamos novas declarações.
+Declare as variáveis no início para melhor clareza e para ter um lugar para se procurar as variáveis locais. Isso também evita que façamos novas declarações.
 ```js
 let nome, raca, cidade, idade;
 
@@ -176,7 +176,103 @@ let y = new String('Caramelo');
 
 ## Não use `new Object()`
 * Use `{}` em vez de `new Object()`
-* Use `` em vez de ``
-* Use `` em vez de ``
-* Use `` em vez de ``
-* Use `` em vez de ``
+* Use `''` ou `""` em vez de `new String()`
+* Use `0` em vez de `new Number()`
+* Use `false` em vez de `new Boolean()`
+* Use `[]` em vez de `new Array()`
+* Use `/()/` em vez de `new RegExp()`
+* Use `function (){}` em vez de `new Function()`
+
+```js
+let x1 = {};
+let x2 = '';
+let x3 = 0;
+let x4 = false;
+let x5 = [];
+let x6 = /()/;
+let x7 = function(){};
+```
+
+## Cuidado com a conversão automática de tipos
+JavaScript não é fortemente tipada. Assim, uma variável pode conter diferentes tipos, e uma variável pode ter seu tipo alterado.
+```js
+let x = 'Olá'; // x tem o tipo string
+x = 5;         // altera o tipo de x para number
+```
+Ao fazer operações matemáticas, JavaScript pode converter numbers para strings:
+```js
+let x = 5 + 7;   // x.valueOf() é 12, typeof x é um number
+let x = 5 + "7"; // x.valueOf() é 57, typeof x é uma string
+let x = "5" + 7; // x.valueOf() é 57, typeof x é uma string
+let x = 5 - 7;   // x.valueOf() é -2, typeof x é um number
+let x = 5 - "7"; // x.valueOf() é -2, typeof x é um number
+let x = "5" - 7; // x.valueOf() é -2, typeof x é um number
+let x = 5 - "x"; // x.valueOf() é NaN, typeof x é um number
+```
+Ao subtrair uma string de uma string não gera nenhum erro, mas retorna `NaN`(Not a Number):
+```js
+'String1' - 'String2' // retorna NaN
+```
+
+## Comparações com `===`
+O operador `==` sempre converte os tipos antes da conversão para combiná-los.
+O operador `===` força a comparação entre tipos e valores.
+```js
+0 == "";    // true
+1 == "1";   // true
+1 == true;  // true
+
+0 === "";   // false
+1 === "1";  // false
+1 === true; // false
+```
+
+## Use parâmetros predefinidos
+Se uma função é chamada faltando um argumento, o valor desse argumento ausente é definido como `undefined`. Valores `undefined` podem quebrar seu código. É uma boa prática definir valores padrão para os argumentos.
+```js
+function (a=1, b=1) { ... }
+```
+
+## Termine os switches com defaults
+Sempre termine um `switch` com `default`.
+```js
+switch (new Date().getDay()) {
+  case 0:
+    day = "Domingo";
+    break;
+  case 1:
+    day = "Segunda-feira";
+    break;
+  case 2:
+    day = "Terça-feira";
+    break;
+  case 3:
+    day = "Quarta-feira";
+    break;
+  case 4:
+    day = "Quinta-feira";
+    break;
+  case 5:
+    day = "Sexta-feira";
+    break;
+  case 6:
+    day = "Sábado";
+    break;
+  default:
+    day = "Desconhecido";
+}
+```
+
+## Evite usar `eval()`
+A função `eval()` é usada para rodar textos como códigos. Na maioria dos casos, não é necessário usá-la. Como ela permite a execução de código arbitrário, pode representar também um problema de segurança.
+
+## Algumas definições para um código mais limpo e legível
+* Use indentação com 2 espaços;
+* Use aspas simples para strings;
+* Adicione um espaço antes de palavras-chave;
+* Adicione um espaço antes do parêntese de uma função;
+* Adicione um espaço após vírgulas;
+
+Mais padrões para um código JavaScript mais limpo e legível podem ser consultados [aqui](https://standardjs.com/rules.html).
+
+Esta parte do tutorial foi baseada [nesta página](https://www.w3schools.com/js/js_best_practices.asp).
