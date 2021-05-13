@@ -7,3 +7,4 @@ Tutoriais em vídeo disponíveis:
 # Páginas
 * [Preparando o ambiente de desenvolvimento Flutter](https://github.com/ES2-UFPI/MiAuDocao/wiki/Preparando-o-ambiente-de-desenvolvimento-Flutter)
 * [Primeiros passos](https://github.com/ES2-UFPI/MiAuDocao/wiki/Primeiros-passos)
+* [Construindo uma API em Node.js usando o framework Express e persistindo dados com MySQL](https://github.com/ES2-UFPI/MiAuDocao/wiki/Construindo-uma-API-em-Node.js-usando-o-framework-Express-e-persistindo-dados-com-MySQL)
