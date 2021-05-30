@@ -41,7 +41,7 @@
 ## Avaliação de desempenho
 | Membro                                                     | Desempenho                               | Avaliação |
 |------------------------------------------------------------|------------------------------------------|-----------|
-| [Diego Winter](https://github.com/diegowinter)             | Executou suas com êxito suas atividades. | 1.0       |
-| [Hernandes Erick](https://github.com/hern4ndes)            | Executou suas com êxito suas atividades. | 1.0       |
-| [Leandro Oliveira](https://github.com/oliveira-leandro826) | Executou suas com êxito suas atividades. | 1.0       |
-| [Maria Theresa](https://github.com/MariaTheresa1)          | Executou suas com êxito suas atividades. | 1.0       |
+| [Diego Winter](https://github.com/diegowinter)             | Executou com êxito suas atividades.      | 1.0       |
+| [Hernandes Erick](https://github.com/hern4ndes)            | Executou com êxito suas atividades.      | 1.0       |
+| [Leandro Oliveira](https://github.com/oliveira-leandro826) | Executou com êxito suas atividades.      | 1.0       |
+| [Maria Theresa](https://github.com/MariaTheresa1)          | Executou com êxito suas atividades.      | 1.0       |
