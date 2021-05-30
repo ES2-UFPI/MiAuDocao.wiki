@@ -3,9 +3,10 @@
 
 # Histórico de revisões deste documento
 
-| Data       | Versão | Descrição              | Ator                                           |
-|------------|--------|------------------------|------------------------------------------------|
-| 15/05/2021 | 0.1    | Sprint 1: Planejamento | [Diego Winter](https://github.com/diegowinter) |
+| Data       | Versão | Descrição                         | Ator                                           |
+|------------|--------|-----------------------------------|------------------------------------------------|
+| 15/05/2021 | 0.1    | Sprint 1: Planejamento            | [Diego Winter](https://github.com/diegowinter) |
+| 30/05/2021 | 0.2    | Sprint 1: Avaliação de desempenho | [Diego Winter](https://github.com/diegowinter) |
 
 # 1ª Iteração
 ## Informações do Sprint
@@ -36,3 +37,11 @@
 | PB-3: Busca de animal por filtros | Implementar tela de resultados de busca                     | [#10](https://github.com/ES2-UFPI/MiAuDocao/issues/10)        | 16     | [Leandro Oliveira](https://github.com/oliveira-leandro826)                                         | <ul><li>[x] </li></ul> |
 | PB-4: Visualizar perfil de animal | Implementar tela de visualizar animal                       | [#11](https://github.com/ES2-UFPI/MiAuDocao/issues/11)       | 10     | [Hernandes Erick](https://github.com/hern4ndes)                                                    | <ul><li>[x] </li></ul> |
 | PB-4: Visualizar perfil de animal | Implementar endpoint de requisitar informações de um animal | [#12](https://github.com/ES2-UFPI/MiAuDocao/issues/12)       | 7      | [Hernandes Erick](https://github.com/hern4ndes)                                                    | <ul><li>[x] </li></ul> |
+
+## Avaliação de desempenho
+| Membro                                                     | Desempenho                               | Avaliação |
+|------------------------------------------------------------|------------------------------------------|-----------|
+| [Diego Winter](https://github.com/diegowinter)             | Executou suas com êxito suas atividades. | 1.0       |
+| [Hernandes Erick](https://github.com/hern4ndes)            | Executou suas com êxito suas atividades. | 1.0       |
+| [Leandro Oliveira](https://github.com/oliveira-leandro826) | Executou suas com êxito suas atividades. | 1.0       |
+| [Maria Theresa](https://github.com/MariaTheresa1)          | Executou suas com êxito suas atividades. | 1.0       |
