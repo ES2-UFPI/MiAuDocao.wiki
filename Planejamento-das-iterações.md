@@ -45,3 +45,21 @@
 | [Hernandes Erick](https://github.com/hern4ndes)            | Executou com êxito suas atividades.      | 1.0       |
 | [Leandro Oliveira](https://github.com/oliveira-leandro826) | Executou com êxito suas atividades.      | 1.0       |
 | [Maria Theresa](https://github.com/MariaTheresa1)          | Executou com êxito suas atividades.      | 1.0       |
+
+## Sprint Review
+### Planejado
+* Cadastro de animais: Possibilidade de incluir um animal no MiAuDoção;
+* Busca interativa de animais pelo mapa: Exibição de um mapa para mostrar resultados de busca em forma de marcadores;
+* Busca de animais por lista com filtragem: Exibição de resultados de busca em forma de lista, com a possibilidade de filtragem de resultados;
+* Visualização de informações de um animal: Mostra todas as informações de um animal selecionado.
+
+### Implementado
+* Todas as atividades planejadas foram implementadas.
+
+## Sprint Retrospective
+### Problemas
+* O app está requisitando ao sistema operacional a localização toda vez que a tela de busca é aberta, causando um pouco de lentidão;
+* Percebemos que as atividades poderiam ser divididas em partes ainda menores só quando o desenvolvimento foi iniciado.
+
+### Ações
+* Dividir itens do Product Backlog em atividades ainda menores.
