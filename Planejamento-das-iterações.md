@@ -59,7 +59,9 @@
 ## Sprint Retrospective
 ### Problemas
 * O app está requisitando ao sistema operacional a localização toda vez que a tela de busca é aberta, causando um pouco de lentidão;
-* Percebemos que as atividades poderiam ser divididas em partes ainda menores só quando o desenvolvimento foi iniciado.
+* Percebemos que as atividades poderiam ser divididas em partes ainda menores só quando o desenvolvimento foi iniciado;
+* Os pontos dados para as atividades foram um pouco mais altos devido à falta de uma definição melhor do que seria uma atividade de um ponto.
 
 ### Ações
-* Dividir itens do Product Backlog em atividades ainda menores.
+* Dividir itens do Product Backlog em atividades ainda menores;
+* Atribuir pontos adequados às atividades.
