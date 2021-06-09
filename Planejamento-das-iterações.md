@@ -7,6 +7,8 @@
 |------------|--------|-----------------------------------|------------------------------------------------|
 | 15/05/2021 | 0.1    | Sprint 1: Planejamento            | [Diego Winter](https://github.com/diegowinter) |
 | 30/05/2021 | 0.2    | Sprint 1: Avaliação de desempenho | [Diego Winter](https://github.com/diegowinter) |
+| 09/06/2021 | 0.3    | Sprint 2: Planejamento            | [Hernandes Erick](https://github.com/hern4ndes)|
+
 
 # 1ª Iteração
 ## Informações do Sprint
@@ -65,3 +67,23 @@
 ### Ações
 * Dividir itens do Product Backlog em atividades ainda menores;
 * Atribuir pontos adequados às atividades.
+
+# 2ª Iteração
+## Informações do Sprint
+| Descrição       | Valor                                          |
+|-----------------|------------------------------------------------|
+| Data de início  | 14/06/2021                                     |
+| Data de término | 28/06/2021                                     |
+| Total de pontos | 36                                            |
+| Duração         | 14 dias                                        |
+| Líder           | [Hernandes Erick](https://github.com/hern4ndes) |
+
+## Papéis
+| Papel                     | Nome                                                       |
+|---------------------------|------------------------------------------------------------|
+| Desenvolvedor e Avaliador | [Diego Winter](https://github.com/diegowinter)             |
+| Desenvolvedor e Avaliador | [Hernandes Erick](https://github.com/hern4ndes)            |
+| Desenvolvedor e Avaliador | [Leandro Oliveira](https://github.com/oliveira-leandro826) |
+| Desenvolvedor e Avaliador | [Maria Theresa](https://github.com/MariaTheresa1)          |
+
+## História planejada do Sprint
