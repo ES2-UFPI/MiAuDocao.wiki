@@ -74,8 +74,7 @@
 | Descrição       | Valor                                          |
 |-----------------|------------------------------------------------|
 | Data de início  | 14/06/2021                                     |
-| Data de término | 28/06/2021                                     |
-| Total de pontos | 40                                            |
+| Data de término | 35                                            |
 | Duração         | 14 dias                                        |
 | Líder           | [Hernandes Erick](https://github.com/hern4ndes) |
 
@@ -91,18 +90,16 @@
 
 | Backlog item                          | Atividade                                                              | Issues | Pontos | Responsável                                                                                        | Finalizada |
 |---------------------------------------|------------------------------------------------------------------------|--------|--------|----------------------------------------------------------------------------------------------------|------------|
-| PB-5: Manifestação de Interesse       | Implementar endpoint para manifestar intersere em uma animal           |        | 4      | [Maria Theresa](https://github.com/MariaTheresa1)[Maria Theresa](https://github.com/MariaTheresa1) |            |
+| PB-5: Manifestação de Interesse       | Implementar endpoint para manifestar intersere em uma animal           |        | 4      | [Maria Theresa](https://github.com/MariaTheresa1) |            |
 | PB-6: Visualizar perfil de usuário    | Implementar endpoint para retornar dados de um usuario                 |        | 4      | [Leandro Oliveira](https://github.com/oliveira-leandro826)                                         |            |
 | PB-6: Visualizar perfil de usuário    | Implementar tela de visualizar perfil de usuário                       |        | 4      | [Leandro Oliveira](https://github.com/oliveira-leandro826)                                         |            |
-| PB-7: Visualizar feed                 | Alterar busca por lista para usar parâmetros definidos pelo usuário    |        | 2      | [Maria Theresa](https://github.com/MariaTheresa1)[Maria Theresa](https://github.com/MariaTheresa1) |            |
+| PB-7: Visualizar feed                 | Alterar busca por lista para usar parâmetros definidos pelo usuário    |        | 2      | [Maria Theresa](https://github.com/MariaTheresa1) |            |
 | PB-8: Cadastro de usuário             | Criar nova entidade usuário para se relacionar com a entidade animal   |        | 2      | [Diego Winter](https://github.com/diegowinter)                                                     |            |
 | PB-8: Cadastro de usuário             | Implementar endpoint para cadastro de usuário                          |        | 3      | [Diego Winter](https://github.com/diegowinter)                                                     |            |
 | PB-8: Cadastro de usuário             | Implementar tela de cadastro de usuário                                |        | 4      | [Diego Winter](https://github.com/diegowinter)                                                     |            |
-| PB-9: Autenticação de usuário        | Implementar endpoint de autenticação                                   |        | 4      | [Diego Winter](https://github.com/diegowinter)                                                     |            |
-| PB-9: Autenticação de usuário        | Alterar todas as consultas à API considerando a proteção               |        | 2      | [Diego Winter](https://github.com/diegowinter)                                                     |            |
-| PB-9: Autenticação de usuário        | Implementar tela de autenticação de usuário                            |        | 4      | [Diego Winter](https://github.com/diegowinter)                                                     |            |
-| PB-10: Consultar histórico de animais |  Implementar endpoint para retornar animais de um usuário              |        | 2      | [Hernandes Erick](https://github.com/hern4ndes)                                                    |            |
+| PB-9: Marcar animal como adotado        | Implementar endpoint de marcar animal como adotado                                   |        | 2      | [Diego Winter](https://github.com/diegowinter)                                                     |            |
+| PB-10: Consultar histórico de animais | Implementar endpoint para retornar animais de um usuário              |        | 2      | [Hernandes Erick](https://github.com/hern4ndes)                                                    |            |
 | PB-10: Consultar histórico de animais | Implementar endpoint para retornar interessados em um animal           |        | 2      | [Hernandes Erick](https://github.com/hern4ndes)                                                    |            |
 | PB-10: Consultar histórico de animais | Implementar endpoint para retornar animais que o usuário tem interesse |        | 2      | [Hernandes Erick](https://github.com/hern4ndes)                                                    |            |
-| PB-10: Consultar histórico de animais | Implementar tela de histórico de animais                               |        | 2      | [Hernandes Erick](https://github.com/hern4ndes)                                                    |            |
+| PB-10: Consultar histórico de animais | Implementar tela de histórico de animais                               |        | 4      | [Hernandes Erick](https://github.com/hern4ndes)                                                    |            |
 
