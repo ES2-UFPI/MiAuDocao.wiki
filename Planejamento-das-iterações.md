@@ -71,11 +71,12 @@
 
 # 2ª Iteração
 ## Informações do Sprint
-| Descrição       | Valor                                          |
-|-----------------|------------------------------------------------|
-| Data de início  | 14/06/2021                                     |
-| Data de término | 35                                            |
-| Duração         | 14 dias                                        |
+| Descrição       | Valor                                           |
+|-----------------|-------------------------------------------------|
+| Data de início  | 14/06/2021                                      |
+| Data de término | 28/06/2021                                      |
+| Total de pontos | 35                                              |
+| Duração         | 14 dias                                         |
 | Líder           | [Hernandes Erick](https://github.com/hern4ndes) |
 
 ## Papéis
@@ -90,7 +91,7 @@
 
 | Backlog item                          | Atividade                                                              | Issues | Pontos | Responsável                                                                                        | Finalizada |
 |---------------------------------------|------------------------------------------------------------------------|--------|--------|----------------------------------------------------------------------------------------------------|------------|
-| PB-5: Manifestação de Interesse       | Implementar endpoint para manifestar intersere em uma animal           |        | 4      | [Maria Theresa](https://github.com/MariaTheresa1) |            |
+| PB-5: Manifestação de Interesse       | Implementar endpoint para manifestar interesse em um animal           |        | 4      | [Maria Theresa](https://github.com/MariaTheresa1) |            |
 | PB-6: Visualizar perfil de usuário    | Implementar endpoint para retornar dados de um usuario                 |        | 4      | [Leandro Oliveira](https://github.com/oliveira-leandro826)                                         |            |
 | PB-6: Visualizar perfil de usuário    | Implementar tela de visualizar perfil de usuário                       |        | 4      | [Leandro Oliveira](https://github.com/oliveira-leandro826)                                         |            |
 | PB-7: Visualizar feed                 | Alterar busca por lista para usar parâmetros definidos pelo usuário    |        | 2      | [Maria Theresa](https://github.com/MariaTheresa1) |            |
