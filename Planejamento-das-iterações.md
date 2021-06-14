@@ -102,5 +102,5 @@
 | PB-10: Consultar histórico de animais | Implementar endpoint para retornar animais de um usuário              |        | 2      | [Hernandes Erick](https://github.com/hern4ndes)                                                    |            |
 | PB-10: Consultar histórico de animais | Implementar endpoint para retornar interessados em um animal           |        | 2      | [Hernandes Erick](https://github.com/hern4ndes)                                                    |            |
 | PB-10: Consultar histórico de animais | Implementar endpoint para retornar animais que o usuário tem interesse |        | 2      | [Hernandes Erick](https://github.com/hern4ndes)                                                    |            |
-| PB-10: Consultar histórico de animais | Implementar tela de histórico de animais                               |        | 4      | [Hernandes Erick](https://github.com/hern4ndes)                                                    |            |
+| PB-10: Consultar histórico de animais | Implementar tela de histórico de animais                               |  #38      | 4      | [Hernandes Erick](https://github.com/hern4ndes)                                                    |            |
 
