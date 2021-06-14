@@ -27,7 +27,7 @@ Vamos partir do início na construção de um teste de widget em Flutter. Primei
 <img src="https://user-images.githubusercontent.com/24456956/117973166-6c1bcd80-b302-11eb-9d77-07eb8722eb47.png" height="400">
 </p>
 
-Para os testes, usamos a pasta `test` que já é criada automaticamente. Dentro desta pasta, podemos criar um arquivo para implementarmos nossos testes. Por exemplo, `widget_test.dart` (neste exemplo vamos usar o mesmo nome do arquivo de teste que já vem com a instalação).
+Para os testes, usamos a pasta `test` que já é criada automaticamente. Dentro desta pasta, podemos criar um arquivo para implementarmos nossos testes. Por exemplo, `widget_test.dart` (neste exemplo vamos usar o mesmo nome do arquivo de teste que já vem com o projeto).
 
 Podemos começar nosso primeiro teste como a seguir:
 ```dart
@@ -46,7 +46,7 @@ void main() {
   });
 }
 ```
-Podemos observar que temos uma função principal `main` e dentro definimos nosso teste chamado `testWidgets`. Chamamos `await tester.pumpWidget(MyApp())` para que nossa aplicação seja construída e acione um frame em seguida. Assim, podemos fazer algumas verificações, como a feita em `expect(find.text('0'), findsOneWidget)` onde é esperado a existência de um Widget com o valor 0. Para testar também se está aparecendo algum valor que não deveria, podemos também usar o `findsNothing`, como em `expect(find.text('1'), findsNothing)` onde sabemos que o valor 1 não deve aparecer até que alguém toque no botão para incrementar o contador.
+Podemos observar que temos uma função principal `main` e dentro definimos nosso teste chamado `testWidgets`. Chamamos `await tester.pumpWidget(MyApp())` para que nossa aplicação seja construída e acione um frame em seguida. Assim, podemos fazer algumas verificações, como a feita em `expect(find.text('0'), findsOneWidget)` onde é esperado a existência de um Widget com o valor 0. Para testar se está aparecendo algum valor que não deveria, podemos também usar o `findsNothing`, como em `expect(find.text('1'), findsNothing)` onde sabemos que o valor 1 não deve aparecer até que alguém toque no botão para incrementar o contador.
 
 Certo, mas como podemos testar se está tudo funcionando ao apertar o botão? Podemos chamar um evento de toque para que o botão seja tocado e que possamos fazer novas verificações.
 
