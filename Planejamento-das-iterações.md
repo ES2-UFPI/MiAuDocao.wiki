@@ -104,3 +104,30 @@
 | PB-10: Consultar histórico de animais | Implementar endpoint para retornar animais que o usuário tem interesse |    [#37](https://github.com/ES2-UFPI/MiAuDocao/issues/37)    | 2      | [Hernandes Erick](https://github.com/hern4ndes)                                                    |            |
 | PB-10: Consultar histórico de animais | Implementar tela de histórico de animais                               |  [#38](https://github.com/ES2-UFPI/MiAuDocao/issues/38)      | 4      | [Hernandes Erick](https://github.com/hern4ndes)                                                    |            |
 
+## Avaliação de desempenho
+| Membro                                                     | Desempenho                               | Avaliação |
+|------------------------------------------------------------|------------------------------------------|-----------|
+| [Diego Winter](https://github.com/diegowinter)             | Executou com êxito suas atividades.      | 1.0       |
+| [Hernandes Erick](https://github.com/hern4ndes)            | Executou com êxito suas atividades.      | 1.0       |
+| [Leandro Oliveira](https://github.com/oliveira-leandro826) | Executou com êxito suas atividades.      | 1.0       |
+| [Maria Theresa](https://github.com/MariaTheresa1)          | Executou com êxito suas atividades.      | 1.0       |
+
+## Sprint Review
+### Planejado
+* Implementar manifestação de interesse em um animal;
+* Visualizar perfil de um usuário;
+* Visualizar feed (sugestões iniciais de busca);
+* Cadastro de usuário;
+* Marcar animal como adotado;
+* Consultar histórico de animais.
+
+### Implementado
+* Todas as atividades planejadas foram implementadas.
+
+## Sprint Retrospective
+### Problemas
+* A execução dos testes se mostrou instável, provavelmente por problemas com a conexão com o MySQL, tendo como consequência o desenvolvimento de poucos testes.  
+
+### Ações
+* Verificar as causas dos problemas e solucioná-las; 
+* Implementação de mais testes.
