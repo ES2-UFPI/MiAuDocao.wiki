@@ -126,7 +126,7 @@
 
 ## Sprint Retrospective
 ### Problemas
-* A execução dos testes se mostrou instável, provavelmente por problemas com a conexão com o MySQL, tendo como consequência o desenvolvimento de poucos testes.  
+* A execução dos testes se mostrou instável, provavelmente por problemas com a conexão com o MySQL, tendo como consequência o desenvolvimento de testes apenas no final da sprint e em pouca quantidade. 
 
 ### Ações
 * Verificar as causas dos problemas e solucioná-las; 
