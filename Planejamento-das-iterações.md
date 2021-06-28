@@ -141,3 +141,5 @@
 | Criação de um usuário                              | [Diego Winter](https://github.com/diegowinter)     | [usuario.test.js](https://github.com/ES2-UFPI/MiAuDocao/blob/main/miaudocao_api/__tests__/usuario.test.js) | [#29](https://github.com/ES2-UFPI/MiAuDocao/issues/29)                  |
 | Requisição de animais de um usuário                | [Hernandes Erick](https://github.com/hern4ndes)  | [usuario.test.js](https://github.com/ES2-UFPI/MiAuDocao/blob/main/miaudocao_api/__tests__/usuario.test.js) | [#35](https://github.com/ES2-UFPI/MiAuDocao/issues/35)                  |
 | Requisição de animais que um usuário tem interesse | [Maria Theresa](https://github.com/MariaTheresa1)    | [usuario.test.js](https://github.com/ES2-UFPI/MiAuDocao/blob/main/miaudocao_api/__tests__/usuario.test.js) | [#37](https://github.com/ES2-UFPI/MiAuDocao/issues/37)                 |
+
+[Detalhes da execução do workflow](https://github.com/ES2-UFPI/MiAuDocao/runs/2927064788?check_suite_focus=true)
