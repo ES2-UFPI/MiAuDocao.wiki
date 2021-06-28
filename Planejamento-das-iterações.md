@@ -133,12 +133,11 @@
 * Implementação de mais testes.
 
 ### Testes
-| Descrição                                          | Desenvolvedor    | Teste                                                                                                      | Issue relacionada |
+| Descrição do Teste                                         | Desenvolvedor    | Teste                                                                                                      | Issue relacionada |
 |----------------------------------------------------|------------------|------------------------------------------------------------------------------------------------------------|-------------------|
-| Criação de um animal                               | Diego Winter     | [animal.test.js](https://github.com/ES2-UFPI/MiAuDocao/blob/main/miaudocao_api/__tests__/animal.test.js)   |                   |
-| Requisição de um animal                            | Leandro Oliveira | [animal.test.js](https://github.com/ES2-UFPI/MiAuDocao/blob/main/miaudocao_api/__tests__/animal.test.js)   |                   |
-| Requisição de interessados em um animal            | Hernandes Erick  | [animal.test.js](https://github.com/ES2-UFPI/MiAuDocao/blob/main/miaudocao_api/__tests__/animal.test.js)   |                   |
-| Requisição de usuários com interesse em um animal  | Hernandes Erick  | [animal.test.js](https://github.com/ES2-UFPI/MiAuDocao/blob/main/miaudocao_api/__tests__/animal.test.js)   |                   |
-| Criação de um usuário                              | Diego Winter     | [usuario.test.js](https://github.com/ES2-UFPI/MiAuDocao/blob/main/miaudocao_api/__tests__/usuario.test.js) |                   |
-| Requisição de animais de um usuário                | Hernandes Erick  | [usuario.test.js](https://github.com/ES2-UFPI/MiAuDocao/blob/main/miaudocao_api/__tests__/usuario.test.js) |                   |
-| Requisição de animais que um usuário tem interesse | Maria Theresa    | [usuario.test.js](https://github.com/ES2-UFPI/MiAuDocao/blob/main/miaudocao_api/__tests__/usuario.test.js) |                   |
+| Criação de um animal                               | [Diego Winter](https://github.com/diegowinter)     | [animal.test.js](https://github.com/ES2-UFPI/MiAuDocao/blob/main/miaudocao_api/__tests__/animal.test.js)   | [#6](https://github.com/ES2-UFPI/MiAuDocao/issues/6)                  |
+| Requisição de um animal                            | [Leandro Oliveira](https://github.com/oliveira-leandro826) | [animal.test.js](https://github.com/ES2-UFPI/MiAuDocao/blob/main/miaudocao_api/__tests__/animal.test.js)   | [#12](https://github.com/ES2-UFPI/MiAuDocao/issues/12)                   |
+| Requisição de interessados em um animal            | [Hernandes Erick](https://github.com/hern4ndes)  | [animal.test.js](https://github.com/ES2-UFPI/MiAuDocao/blob/main/miaudocao_api/__tests__/animal.test.js)   | [#36](https://github.com/ES2-UFPI/MiAuDocao/issues/36)                   |
+| Criação de um usuário                              | [Diego Winter](https://github.com/diegowinter)     | [usuario.test.js](https://github.com/ES2-UFPI/MiAuDocao/blob/main/miaudocao_api/__tests__/usuario.test.js) | [#29](https://github.com/ES2-UFPI/MiAuDocao/issues/29)                  |
+| Requisição de animais de um usuário                | [Hernandes Erick](https://github.com/hern4ndes)  | [usuario.test.js](https://github.com/ES2-UFPI/MiAuDocao/blob/main/miaudocao_api/__tests__/usuario.test.js) | [#35](https://github.com/ES2-UFPI/MiAuDocao/issues/35)                  |
+| Requisição de animais que um usuário tem interesse | [Maria Theresa](https://github.com/MariaTheresa1)    | [usuario.test.js](https://github.com/ES2-UFPI/MiAuDocao/blob/main/miaudocao_api/__tests__/usuario.test.js) | [#37](https://github.com/ES2-UFPI/MiAuDocao/issues/37)                 |
