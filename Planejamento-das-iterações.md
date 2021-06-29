@@ -4,11 +4,12 @@
 
 # Histórico de revisões deste documento
 
-| Data       | Versão | Descrição                         | Ator                                           |
-|------------|--------|-----------------------------------|------------------------------------------------|
-| 15/05/2021 | 0.1    | Sprint 1: Planejamento            | [Diego Winter](https://github.com/diegowinter) |
-| 30/05/2021 | 0.2    | Sprint 1: Avaliação de desempenho | [Diego Winter](https://github.com/diegowinter) |
-| 09/06/2021 | 0.3    | Sprint 2: Planejamento            | [Hernandes Erick](https://github.com/hern4ndes)|
+| Data       | Versão | Descrição                         | Ator                                            |
+|------------|--------|-----------------------------------|-------------------------------------------------|
+| 15/05/2021 | 0.1    | Sprint 1: Planejamento            | [Diego Winter](https://github.com/diegowinter)  |
+| 30/05/2021 | 0.2    | Sprint 1: Avaliação de desempenho | [Diego Winter](https://github.com/diegowinter)  |
+| 09/06/2021 | 0.3    | Sprint 2: Planejamento            | [Hernandes Erick](https://github.com/hern4ndes) |
+| 28/06/2021 | 0.4    | Sprint 2: Finalização             | [Hernandes Erick](https://github.com/hern4ndes) |
 
 
 # 1ª Iteração
@@ -143,3 +144,23 @@
 | Requisição de animais que um usuário tem interesse | [Maria Theresa](https://github.com/MariaTheresa1)    | [usuario.test.js](https://github.com/ES2-UFPI/MiAuDocao/blob/main/miaudocao_api/__tests__/usuario.test.js) | [#37](https://github.com/ES2-UFPI/MiAuDocao/issues/37)                 |
 
 [Detalhes da execução do workflow](https://github.com/ES2-UFPI/MiAuDocao/runs/2927064788?check_suite_focus=true)
+
+# 3ª Iteração
+## Informações do Sprint
+| Descrição       | Valor                                             |
+|-----------------|---------------------------------------------------|
+| Data de início  | 05/07/2021                                        |
+| Data de término | 19/07/2021                                        |
+| Total de pontos | 40                                                |
+| Duração         | 14 dias                                           |
+| Líder           | [Maria Theresa](https://github.com/MariaTheresa1) |
+
+## Papéis
+| Papel                     | Nome                                                       |
+|---------------------------|------------------------------------------------------------|
+| Desenvolvedor e Avaliador | [Diego Winter](https://github.com/diegowinter)             |
+| Desenvolvedor e Avaliador | [Hernandes Erick](https://github.com/hern4ndes)            |
+| Desenvolvedor e Avaliador | [Leandro Oliveira](https://github.com/oliveira-leandro826) |
+| Desenvolvedor e Avaliador | [Maria Theresa](https://github.com/MariaTheresa1)          |
+
+## História planejada do Sprint
