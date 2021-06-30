@@ -5,12 +5,13 @@
 
 # Histórico de revisões deste documento
 
-| Data       | Versão | Descrição                         | Ator                                            |
-|------------|--------|-----------------------------------|-------------------------------------------------|
-| 15/05/2021 | 0.1    | Sprint 1: Planejamento            | [Diego Winter](https://github.com/diegowinter)  |
-| 30/05/2021 | 0.2    | Sprint 1: Avaliação de desempenho | [Diego Winter](https://github.com/diegowinter)  |
-| 09/06/2021 | 0.3    | Sprint 2: Planejamento            | [Hernandes Erick](https://github.com/hern4ndes) |
-| 28/06/2021 | 0.4    | Sprint 2: Finalização             | [Hernandes Erick](https://github.com/hern4ndes) |
+| Data       | Versão | Descrição                         | Ator                                              |
+|------------|--------|-----------------------------------|---------------------------------------------------|
+| 15/05/2021 | 0.1    | Sprint 1: Planejamento            | [Diego Winter](https://github.com/diegowinter)    |
+| 30/05/2021 | 0.2    | Sprint 1: Avaliação de desempenho | [Diego Winter](https://github.com/diegowinter)    |
+| 09/06/2021 | 0.3    | Sprint 2: Planejamento            | [Hernandes Erick](https://github.com/hern4ndes)   |
+| 28/06/2021 | 0.4    | Sprint 2: Finalização             | [Hernandes Erick](https://github.com/hern4ndes)   |
+| 30/06/2021 | 0.5    | Sprint 3: Planejamento            | [Maria Theresa](https://github.com/MariaTheresa1) |
 
 
 # 1ª Iteração
