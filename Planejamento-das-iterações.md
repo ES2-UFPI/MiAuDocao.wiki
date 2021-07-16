@@ -12,6 +12,7 @@
 | 09/06/2021 | 0.3    | Sprint 2: Planejamento            | [Hernandes Erick](https://github.com/hern4ndes)   |
 | 28/06/2021 | 0.4    | Sprint 2: Finalização             | [Hernandes Erick](https://github.com/hern4ndes)   |
 | 30/06/2021 | 0.5    | Sprint 3: Planejamento            | [Maria Theresa](https://github.com/MariaTheresa1) |
+| 16/07/2021 | 0.6    | Sprint 3: Avaliação e finalização | [Maria Theresa](https://github.com/MariaTheresa1) |
 
 
 # 1ª Iteração
@@ -185,3 +186,31 @@
 | PB-15: Visualizar favoritos             | Criar endpoint para requisitar os favoritos de um usuário                                                                   | [#73](https://github.com/ES2-UFPI/MiAuDocao/issues/73) |   2    | [Hernandes Erick](https://github.com/hern4ndes)            | <ul><li>[ ] </li></ul> |
 | PB-15: Visualizar favoritos             | Alterar widget de item de animal para adaptar à lista de favoritos                                                        | [#74](https://github.com/ES2-UFPI/MiAuDocao/issues/74) |   3    | [Hernandes Erick](https://github.com/hern4ndes)            | <ul><li>[ ] </li></ul> |
 | PB-15: Visualizar favoritos             | Criar tela de visualizar favoritos                                                                                          | [#75](https://github.com/ES2-UFPI/MiAuDocao/issues/75) |   5    | [Hernandes Erick](https://github.com/hern4ndes)            | <ul><li>[ ] </li></ul> |
+
+## Avaliação de desempenho
+| Membro                                                     | Desempenho                               | Avaliação |
+|------------------------------------------------------------|------------------------------------------|-----------|
+| [Diego Winter](https://github.com/diegowinter)             | Executou com êxito suas atividades.      | 1.0       |
+| [Hernandes Erick](https://github.com/hern4ndes)            | Executou com êxito suas atividades.      | 1.0       |
+| [Leandro Oliveira](https://github.com/oliveira-leandro826) | Executou com êxito suas atividades.      | 1.0       |
+| [Maria Theresa](https://github.com/MariaTheresa1)          | Executou com êxito suas atividades.      | 1.0       |
+
+## Sprint Review
+### Planejado
+* Sistema de perguntas e respostas;
+* Alertas;
+* Visualizar notificações;
+* Marcar animal como favorito;
+* Visualizar favoritos.
+
+### Implementado
+* Todas as atividades planejadas foram implementadas.
+
+## Sprint Retrospective
+### Problemas
+* As notificações não são enviadas para o sistema de notificações do aparelho do usuário (feature prevista em outro item do Product Backlog), com o usuário tendo que consultar a tela de notificações para ver novas;
+* Endpoints que retornam listas não possuem um sistema de paginação, podendo fazer com que muitos resultados causem problemas de desempenho.
+
+### Ações
+* Implementar a feature de notificações em tempo real;
+* Implementar um sistema de paginação em endpoints que retornam listas de dados, para melhorar a performance.
