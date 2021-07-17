@@ -214,3 +214,8 @@
 ### Ações
 * Implementar a feature de notificações em tempo real;
 * Implementar um sistema de paginação em endpoints que retornam listas de dados, para melhorar a performance.
+
+## Primeira versão
+Web: [https://miaudocaobeta.netlify.app](https://miaudocaobeta.netlify.app)
+
+Android: [MiAuDoção v1.0.0](https://github.com/ES2-UFPI/MiAuDocao/releases/tag/v1.0.0)
